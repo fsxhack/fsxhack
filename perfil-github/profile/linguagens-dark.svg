@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 305" role="img" aria-label="Linguagens. à espera da primeira atualização">
+<style>
+text{font-family:-apple-system,"Segoe UI","Helvetica Neue",Arial,"Liberation Sans",sans-serif;paint-order:stroke;stroke:#0b1120;stroke-width:4px;stroke-linejoin:round}
+.s{animation:s .7s cubic-bezier(.2,.7,.2,1) both}@keyframes s{from{opacity:0;transform:translateY(26px)}}
+.v{transform-box:fill-box;transform-origin:50% 100%;animation:v .8s cubic-bezier(.2,.7,.2,1) both}@keyframes v{from{transform:scaleY(0)}}
+.x{transform-box:fill-box;transform-origin:0 50%;animation:x .8s cubic-bezier(.2,.7,.2,1) both}@keyframes x{from{transform:scaleX(0)}}
+.z{transform-box:fill-box;transform-origin:50% 50%;animation:z .6s cubic-bezier(.2,.7,.2,1) both}@keyframes z{from{transform:scale(0)}}
+.l{stroke-dasharray:1;animation:l 1.8s ease-out both}@keyframes l{from{stroke-dashoffset:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="480" height="300" rx="12" fill="#0b1120"/>
+<text x="24.0" y="36.0" font-size="17" font-weight="600" fill="#f2f5ff" text-anchor="start">Linguagens</text>
+<text x="240.0" y="158.0" font-size="15" font-weight="400" fill="#9aa9cd" text-anchor="middle">À espera da primeira atualização</text>
+</svg>
